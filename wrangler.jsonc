@@ -1,0 +1,19 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "kazumi-sync",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-22",
+  "observability": {
+    "enabled": true,
+  },
+  "keep_vars": true,
+  "r2_buckets": [
+    {
+      "binding": "SYNC_BUCKET",
+      "bucket_name": "kazumi-sync",
+    },
+  ],
+  "secrets": {
+    "required": ["DAV_USERNAME", "DAV_PASSWORD"],
+  },
+}
